@@ -1,0 +1,11 @@
+{
+  "vendor_name": "Acme Cloud Infrastructure Inc.",
+  "invoice_number": "INV-2026-0842",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "subtotal": 4250.00,
+  "tax": 340.00,
+  "total_amount": 4590.00,
+  "currency": "USD",
+  "purchase_order_number": "PO-2026-1094"
+}
